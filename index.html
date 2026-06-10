@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Футбольный Pack Opener</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Футбольный Pack Opener</h1>
+        
+        <div class="menu">
+            <button id="getPlayerBtn" class="btn">Получить игрока</button>
+            <button id="myCollectionBtn" class="btn">Моя коллекция</button>
+        </div>
+
+        <div id="gameArea" class="game-area">
+            <div id="cardDisplay" class="card-display">
+                <!-- Здесь будет отображаться полученная карточка -->
+            </div>
+        </div>
+
+        <div id="collectionArea" class="collection-area hidden">
+            <h2>Моя коллекция</h2>
+            <div id="collectionGrid" class="collection-grid">
+                <!-- Карточки коллекции будут здесь -->
+            </div>
+            <button id="backToGameBtn" class="btn back-btn">Вернуться к игре</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
